@@ -35,11 +35,11 @@ Ik heb een root gemaakt met daar in kleuren en fonts.
 }
 ```
 
-`  
-<section class="section1">
+```
+  <section class="section1">
             <form action="">
                 <input class="input-search" type="text" placeholder="Vind hier je boek" name="search">
                 <button type="submit" class="search-button">Zoek▶</button>
             </form>
         </section>
-`
+```
