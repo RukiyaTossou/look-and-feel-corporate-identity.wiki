@@ -1,5 +1,6 @@
 ## corporate identity
-```:root{
+```
+:root{
     /* ===== Colors ===== */
     --body-color: #E4E9F7;
     --sidebar-color: #FFF;
