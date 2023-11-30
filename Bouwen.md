@@ -1,6 +1,6 @@
 ## corporate identity
-```
 Ik heb een root gemaakt met daar in kleuren en fonts.
+```
 :root{
     /* ===== Colors ===== */
     --body-color: #E4E9F7;
