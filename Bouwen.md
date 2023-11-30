@@ -35,6 +35,7 @@ Ik heb een root gemaakt met daar in kleuren en fonts.
 }
 ```
 
+In de code hieronder maak ik de zoekbar met knop. Ik maak gebruik van een form met een input en voor er naast een button.  
 ```
   <section class="section1">
             <form action="">
