@@ -10,7 +10,9 @@
 
 
 ## breakdown schets 
-![Afbeelding van WhatsApp op 2023-11-30 om 14 19 14_e5ebccd8](https://github.com/RukiyaTossou/look-and-feel-corporate-identity/assets/114156045/45c20488-fadd-45ee-bd53-5d932f379a41)
+
+<img src="https://github.com/RukiyaTossou/look-and-feel-corporate-identity/assets/114156045/45c20488-fadd-45ee-bd53-5d932f379a41)" alt="Image" width="200" height="300">
+
 
 # Figma 
 ![image](https://github.com/RukiyaTossou/look-and-feel-corporate-identity/assets/114156045/7557e959-1b7d-4cde-852b-bfb772abe55c)
