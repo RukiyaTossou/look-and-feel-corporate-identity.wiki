@@ -11,7 +11,7 @@
 
 ## breakdown schets 
 
-<img src="https://github.com/RukiyaTossou/look-and-feel-corporate-identity/assets/114156045/45c20488-fadd-45ee-bd53-5d932f379a41)" alt="Image" width="200" height="300">
+<img src="https://github.com/RukiyaTossou/look-and-feel-corporate-identity/assets/114156045/45c20488-fadd-45ee-bd53-5d932f379a41)" alt="Image" width="300" height="350">
 
 
 # Figma 
