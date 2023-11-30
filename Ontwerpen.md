@@ -1,6 +1,6 @@
 # Schetsen 
 ## Low-fi schets
-<img src="https://github.com/RukiyaTossou/look-and-feel-corporate-identity/assets/114156045/b9b4ad5c-0943-497e-bd66-920067864340" alt="Image" width="100" height="100">
+<img src="https://github.com/RukiyaTossou/look-and-feel-corporate-identity/assets/114156045/b9b4ad5c-0943-497e-bd66-920067864340" alt="Image" width=200" height="300">
 
 ![Afbeelding van WhatsApp op 2023-11-30 om 14 19 14_81afad8f](https://github.com/RukiyaTossou/look-and-feel-corporate-identity/assets/114156045/20a84d8a-3753-4cab-8660-18773e7e66b8)
 
