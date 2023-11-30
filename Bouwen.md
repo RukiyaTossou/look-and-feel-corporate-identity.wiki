@@ -34,8 +34,10 @@ Ik heb een root gemaakt met daar in kleuren en fonts.
      --primary-font:"Avenir-roman", "Montserrat", "Poppins", sans-serif;
 }
 ```
+## Search bar
 
-In de code hieronder maak ik de zoekbar met knop. Ik maak gebruik van een form met een input en voor er naast een button.  
+In de code hieronder maak ik de zoekbar met knop. Ik maak gebruik van een form met een input en voor er naast een button.
+Door een duidelijke tekst in de placeholder is het voor de gebruiker ook duidelijk wat je precies kan zoeken. Het pijltje dat ik gebruik bij de zoek knop hoort heb ik toegepast vanuit de styleguide en hoort bij de huisstijl. 
 ```
   <section class="section1">
             <form action="">
