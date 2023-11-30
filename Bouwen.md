@@ -1,6 +1,5 @@
 ## corporate identity
-
-`:root{
+```:root{
     /* ===== Colors ===== */
     --body-color: #E4E9F7;
     --sidebar-color: #FFF;
@@ -31,4 +30,5 @@
 
      /* font */
      --primary-font:"Avenir-roman", "Montserrat", "Poppins", sans-serif;
-}`
+}
+```
