@@ -1,1 +1,34 @@
-.
+## corporate identity
+
+`:root{
+    /* ===== Colors ===== */
+    --body-color: #E4E9F7;
+    --sidebar-color: #FFF;
+    --Oba-main-color: #FF0000;
+    --main-color-light: #fafaff;
+    --toggle-color: #DDD;
+    --text-color-light: #020024;
+    --text-color-dark:var(--main-color-light)
+
+    /* ====== Transition ====== */
+    --tran-03: all 0.2s ease;   
+    --tran-03: all 0.3s ease;
+    --tran-04: all 0.3s ease;
+    --tran-05: all 0.3s ease;
+    
+    /* buttons */
+    --btn-main:#000;
+    --hover-btn-main:#414141;
+    --btn-secundair:#fff; 
+    --hover-btn-secundair:#f1f1f1;
+    --btn-special:#eb0505;
+    --hover-btn-scpecial:#cd0404;
+
+    /* Font-size */
+    --title-h1-large:40;
+    --title-h1-medium:30;
+    --title-h1-small:20;
+
+     /* font */
+     --primary-font:"Avenir-roman", "Montserrat", "Poppins", sans-serif;
+}`
