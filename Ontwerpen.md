@@ -8,7 +8,7 @@ Hier zie je een schets die globaal laat zien hoe ik de elementen wil neerzetten 
 
 **mobile**
 
-Deze schets is wat uitgebreider en heeft iet meer detail.  De kleine elementen zijn vergroot netjes getekend.  
+Deze schets is wat uitgebreider en heeft iet meer detail.  De kleine elementen zijn vergroot netjes getekend. Ik wil voor de aanbevolen boeken niet te veel op een rijtje hebben. Met het hartje kan je een boek toevoegen aan een lijst,  ik wil ook nog een klokje toevoegen voor later bekijken. Maar dat kan ook voor een andere user story.   
 
 <img src="https://github.com/RukiyaTossou/look-and-feel-corporate-identity/assets/114156045/20a84d8a-3753-4cab-8660-18773e7e66b8" alt="Image" width="300" height="350">
 
